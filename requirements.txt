@@ -1,6 +1,0 @@
-telethon
-jdatetime
-Pillow
-psutil
-arabic-reshaper
-python-bidi
