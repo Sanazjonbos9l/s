@@ -40,7 +40,7 @@ from telegram.ext import (
 
 logging.disable(logging.CRITICAL)
 BOT_TOKEN = ""           #توکن ربات تلگرام رو اینجا میزارید
-API_KEY = ""            #توکن سایت نات ترک رو اینجا میزارید
+API_KEY = "sk-notrack-dc7fd7591c4218847f6e65d9751a98fe6931c6c66824b4ba"            #توکن سایت نات ترک رو اینجا میزارید
 API_URL = "https://api.notrack.ai/v1/chat/completions"                               
 MODEL = "notrack-uncensored"                                                           
 
