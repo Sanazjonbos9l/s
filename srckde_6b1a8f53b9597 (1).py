@@ -39,12 +39,12 @@ from telegram.ext import (
 )
 
 logging.disable(logging.CRITICAL)
-BOT_TOKEN = ""           #توکن ربات تلگرام رو اینجا میزارید
+BOT_TOKEN = "9267266524:AAFr0655Ioor5MB5rPR3Z0l2dE8cDfTcXqg"           #توکن ربات تلگرام رو اینجا میزارید
 API_KEY = "sk-notrack-dc7fd7591c4218847f6e65d9751a98fe6931c6c66824b4ba"            #توکن سایت نات ترک رو اینجا میزارید
 API_URL = "https://api.notrack.ai/v1/chat/completions"                               
 MODEL = "notrack-uncensored"                                                           
 
-CHANNEL_ID = "@"                                                                     #آیدی کانالتون رو اینجا میزارید
+CHANNEL_ID = "@Mrzverse"                                                                     #آیدی کانالتون رو اینجا میزارید
 FOOTER = f"\n\n{CHANNEL_ID}"
 
 DELETE_AFTER = 300            
@@ -60,14 +60,14 @@ CHAT_EDIT_GAP = 1.5
 LIVE_LIMIT = 3000
 PART_LIMIT = 3000
 HISTORY_SIZE = 12
-NAME_TRIGGERS = ("", "")                                      #اسم های ربات
-THINKING_TEXT = ""                                            #این متنیه که ربات وقتی فکر میکنه مینویسه
-DEFLECT = ""                                                  #این هم متنیه که ربات خودشو معرفی میکنه 
+NAME_TRIGGERS = ("شهلا ", "مهیا")                                      #اسم های ربات
+THINKING_TEXT = " درحال فکر کردنم قربون چشات برم "                                            #این متنیه که ربات وقتی فکر میکنه مینویسه
+DEFLECT = " شهللللللللللللللاممممممممممم من مهیا خوجله هشتممم "                                                  #این هم متنیه که ربات خودشو معرفی میکنه 
 
 API_SEM = asyncio.Semaphore(10)
 
 #پنل مدیریت 
-ADMIN_ID = 0                       #آیدی عددی مدیر ربات رو وارد کنید اینجا
+ADMIN_ID = 5888377320                       #آیدی عددی مدیر ربات رو وارد کنید اینجا
 BOT_OWNER_HAS_PREMIUM = False       #اگه صاحب توکن ربات تلگرام پریمیوم داره این رو بزارید روی (True) 
 DB_PATH = "bot_data.sqlite3"
 
